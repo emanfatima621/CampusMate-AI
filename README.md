@@ -47,14 +47,14 @@ CampusMate AI is a smart student companion designed to organize university workf
 🚀 Setup & Installation
 
 1. Clone the repository:bash
-git clone https://github.com/your-username/CampusMate-AI.git
+git clone https://github.com/emanfatima621/CampusMate-AI.git
 Use code with caution.
-2. Open in Android Studio (Ladybug or newer recommended) and sync Gradle.
-3. Firebase Configuration:
+3. Open in Android Studio (Ladybug or newer recommended) and sync Gradle.
+4. Firebase Configuration:
 	• Create a project in the Firebase Console.
 	• Enable Authentication (Email/Password & Google Sign-In), Cloud Firestore, and Firebase AI Logic (Gemini API).
 	• Download google-services.json and place it inside the app/ directory.
-4. Optional Offline Neural Model Setup:
+5. Optional Offline Neural Model Setup:
 	• Download a MediaPipe-compatible .task bundle (e.g., Qwen2.5-0.5B-Instruct from litert-community on Hugging Face) onto your Android device.
 	• Inside the app, open AI Study Copilot and tap Offline AI: Instant Mode (Tap to Load .task) to import the model.
-5. Build & Run on an Android device (API 26+ recommended).
+6. Build & Run on an Android device (API 26+ recommended).
